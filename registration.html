@@ -1,0 +1,38 @@
+<html>
+<head>
+<title>Registration form </title>
+</head>
+<body bgcolor="cyan">
+<marquee scrollamount="15" behavior="alternate">
+<h1>Registration here......</h1>
+</marquee>
+<hr>
+<center>
+<form action ="cods/Registration.jsp"method="post"enctype="multipart/form-data">
+<lable>Enter Name </label>
+<input type="text" required name="fname" maxlength="10"placeholder ="enter the name "><br><br>
+Enter Number<input type ="number"><br><br>
+Enter Email<input type="email "><br><br>
+Enter Password<input type="Password"><br><br>
+Gender<input name="gender " value="M" type="radio">male
+<input name="gender "value="F"type="radio">female
+<input name="gender "value "O"type="radio">other<br><br>
+Select file<input type="file"><br><br>
+Select date <input type="date"><br><br>
+select month<input type="month"><br><br>
+Select week<input type="week"><br><br>
+Enter feedback <textarea rows="20"cols="20"></textarea><br><br>
+Select qualification <select name="quali">
+<option>--search--</option>
+<option value="btech">B.tech</option>
+<option>M.tech </option>
+<option>BA </option>
+</select><br><br>
+i agree this condition<input type="checkbox"><br><br>
+<input type="submit"value="record save">
+<input type="reset"value="record clear">
+<input type="button "value="button">
+</form>
+</center>
+</body>
+</html>
